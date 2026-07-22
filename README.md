@@ -1,4 +1,8 @@
-# wxcloudrun-express
+# 弹弹王者好友房服务
+
+微信云托管部署包，提供创建房间、加入房间、双方准备、回合射击、移动、重连和结算接口。
+
+健康检查：`GET /health`
 
 [![GitHub license](https://img.shields.io/github/license/WeixinCloud/wxcloudrun-express)](https://github.com/WeixinCloud/wxcloudrun-express)
 ![GitHub package.json dependency version (prod)](https://img.shields.io/github/package-json/dependency-version/WeixinCloud/wxcloudrun-express/express)
